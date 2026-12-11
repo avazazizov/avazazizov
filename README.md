@@ -52,7 +52,6 @@ class AvazAzizov:
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=python&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4c72b0?style=flat-square&logo=python&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square&logo=xgboost&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
 
@@ -82,32 +81,12 @@ class AvazAzizov:
 | **Pipelines** | `Pipeline`, `ColumnTransformer`, custom transformers, leakage-safe preprocessing |
 | **Regression** | Linear, Polynomial, Ridge, Lasso, Elastic Net, Normal Equation vs. Gradient Descent (Batch / SGD / Mini-batch) |
 | **Classification** | Logistic & Softmax Regression, KNN, SVM, Decision Trees; binary, multiclass, multilabel, multioutput |
-| **Ensembles** | Voting, Bagging & Pasting, Random Forest, Extra Trees, AdaBoost, Gradient Boosting, XGBoost |
+| **Ensembles** | Voting, Bagging & Pasting, Random Forest, Extra Trees, AdaBoost, Gradient Boosting |
 | **Unsupervised** | K-Means, DBSCAN, Elbow & Silhouette scores, PCA / dimensionality reduction |
 | **Imbalanced data** | Stratified splits, class weights, SMOTE, undersampling, threshold tuning |
 | **Evaluation** | Cross-validation, confusion matrix, Precision / Recall / F1, ROC-AUC, PR curves, MAE / RMSE / R², learning curves |
 | **Model tuning** | `GridSearchCV`, `RandomizedSearchCV`, bias–variance diagnosis, regularization, early stopping |
 | **SQL for data** | Joins, `GROUP BY` / `HAVING`, subqueries, CTEs, window functions |
-
----
-
-## Featured projects
-
-### 🧪 [Hands-On ML Lab](https://avazazizov.github.io/hands-on-ml-lab/)
-Interactive, browser-based simulations of core ML concepts: feature scaling, gradient descent, over/underfitting, Gini impurity, SVM margins, PCA, K-Means, backpropagation, vanishing gradients, convolution and attention. Every simulation has a guided tour, explanations and a short quiz.
-`HTML` `CSS` `JavaScript` · [Live demo](https://avazazizov.github.io/hands-on-ml-lab/) · [Repo](https://github.com/avazazizov/hands-on-ml-lab)
-
-### 🎯 [Precision–Recall Playground](https://avazazizov.github.io/hands-on-ml-lab/precision-recall.html)
-Move the decision threshold and watch the confusion matrix, precision, recall, F1 and the PR curve update live.
-`JavaScript` · [Live demo](https://avazazizov.github.io/hands-on-ml-lab/precision-recall.html)
-
-### 🏨 Hotel Booking Cancellation Prediction *(in progress)*
-End-to-end classification project on ~119K hotel bookings: data cleaning with documented decisions, target-leakage removal, stratified split before EDA, cancellation-rate analysis by segment, then pipelines, model comparison and threshold tuning.
-`Pandas` `Scikit-Learn` `Seaborn`
-
-### 🌐 [Portfolio website](https://avazazizov.github.io)
-Personal site with an animated K-Means hero, project showcase and EN / AZ language switch.
-`HTML` `CSS` `JavaScript`
 
 ---
 
@@ -131,8 +110,9 @@ Personal site with an animated K-Means hero, project showcase and EN / AZ langua
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=avazazizov&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=avazazizov&layout=compact&theme=tokyonight&hide_border=true)
+<img src="https://streak-stats.demolab.com/?user=avazazizov&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=avazazizov&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
 
 </div>
 
