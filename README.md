@@ -103,11 +103,3 @@ class AvazAzizov:
 ```
 
 📚 Reading: *Hands-On Machine Learning with Scikit-Learn and PyTorch* — Aurélien Géron
-
-<div align="center">
-
-**Thanks for visiting!** Feel free to reach out for collaboration, feedback or just to talk about data. 🚀
-
-![Profile views](https://komarev.com/ghpvc/?username=avazazizov&color=0066ff&style=flat-square&label=Profile+views)
-
-</div>
