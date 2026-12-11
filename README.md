@@ -104,20 +104,6 @@ class AvazAzizov:
 
 📚 Reading: *Hands-On Machine Learning with Scikit-Learn and PyTorch* — Aurélien Géron
 
----
-
-## GitHub stats
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=avazazizov&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=avazazizov&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
-
-</div>
-
----
-
 <div align="center">
 
 **Thanks for visiting!** Feel free to reach out for collaboration, feedback or just to talk about data. 🚀
